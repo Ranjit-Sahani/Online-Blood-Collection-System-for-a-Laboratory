@@ -1,0 +1,265 @@
+        body {
+
+            margin: 0;
+
+            font-family: Arial, sans-serif;
+
+            background: #f4f7fb;
+
+        }
+
+
+        /* ================= HEADER ================= */
+
+        .header {
+
+            background: #1e293b;
+
+            color: white;
+
+            padding: 18px 30px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+        }
+
+
+        .header h2 {
+
+            margin: 0;
+
+        }
+
+
+        .header a {
+
+            color: white;
+
+            text-decoration: none;
+
+            background: #2563eb;
+
+            padding: 10px 18px;
+
+            border-radius: 5px;
+
+        }
+
+
+        .header a:hover {
+
+            background: #1d4ed8;
+
+        }
+
+
+        /* ================= CONTAINER ================= */
+
+        .container {
+
+            width: 600px;
+
+            max-width: 90%;
+
+            margin: 40px auto;
+
+        }
+
+
+        /* ================= FORM BOX ================= */
+
+        .form-box {
+
+            background: white;
+
+            padding: 30px;
+
+            border-radius: 8px;
+
+            box-shadow:
+                0 3px 10px
+                rgba(0, 0, 0, 0.08);
+
+        }
+
+
+        .form-box h2 {
+
+            margin-top: 0;
+
+            margin-bottom: 25px;
+
+            color: #1e293b;
+
+            text-align: center;
+
+        }
+
+
+        /* ================= FORM GROUP ================= */
+
+        .form-group {
+
+            margin-bottom: 18px;
+
+        }
+
+
+        label {
+
+            display: block;
+
+            margin-bottom: 7px;
+
+            font-weight: bold;
+
+            color: #334155;
+
+        }
+
+
+        input,
+        select {
+
+            width: 100%;
+
+            padding: 11px;
+
+            border:
+                1px solid #cbd5e1;
+
+            border-radius: 5px;
+
+            font-size: 15px;
+
+            box-sizing: border-box;
+
+        }
+
+
+        input:focus,
+        select:focus {
+
+            outline: none;
+
+            border-color: #2563eb;
+
+        }
+
+
+        /* ================= BUTTONS ================= */
+
+        .buttons {
+
+            display: flex;
+
+            gap: 10px;
+
+            margin-top: 25px;
+
+        }
+
+
+        .update-btn {
+
+            flex: 1;
+
+            background: #2563eb;
+
+            color: white;
+
+            border: none;
+
+            padding: 12px;
+
+            border-radius: 5px;
+
+            font-size: 16px;
+
+            cursor: pointer;
+
+        }
+
+
+        .update-btn:hover {
+
+            background: #1d4ed8;
+
+        }
+
+
+        .cancel-btn {
+
+            flex: 1;
+
+            background: #64748b;
+
+            color: white;
+
+            text-align: center;
+
+            text-decoration: none;
+
+            padding: 12px;
+
+            border-radius: 5px;
+
+            font-size: 16px;
+
+            box-sizing: border-box;
+
+        }
+
+
+        .cancel-btn:hover {
+
+            background: #475569;
+
+        }
+
+
+        /* ================= MESSAGE ================= */
+
+        .message {
+
+            background: #fee2e2;
+
+            color: #dc2626;
+
+            padding: 10px;
+
+            margin-bottom: 20px;
+
+            border-radius: 5px;
+
+            text-align: center;
+
+        }
+
+
+        /* ================= STAFF ID ================= */
+
+        .staff-id {
+
+            background: #f1f5f9;
+
+            padding: 12px;
+
+            border-radius: 5px;
+
+            margin-bottom: 20px;
+
+            color: #334155;
+
+        }
+
+
+        .staff-id strong {
+
+            color: #1e293b;
+
+        }

@@ -1,0 +1,490 @@
+
+
+        /* =====================================================
+           GENERAL
+        ===================================================== */
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+            font-family: 'Segoe UI', sans-serif;
+
+        }
+
+
+        body {
+
+            background: #f4f7fb;
+
+        }
+
+
+        /* =====================================================
+           SIDEBAR
+        ===================================================== */
+
+        .sidebar {
+
+            position: fixed;
+
+            top: 0;
+
+            left: 0;
+
+            width: 250px;
+
+            height: 100vh;
+
+            background: #1e293b;
+
+            color: #fff;
+
+            box-shadow:
+                4px 0 15px
+                rgba(0, 0, .15);
+
+        }
+
+
+        .logo {
+
+            text-align: center;
+
+            padding: 28px 10px;
+
+            background: #111827;
+
+            border-bottom:
+                1px solid
+                rgba(255, 255, 255, .08);
+
+        }
+
+
+        .logo h2 {
+
+            font-size: 24px;
+
+            letter-spacing: 1px;
+
+        }
+
+
+        .logo p {
+
+            font-size: 13px;
+
+            color: #94a3b8;
+
+            margin-top: 6px;
+
+        }
+
+
+        .sidebar ul {
+
+            list-style: none;
+
+            margin-top: 20px;
+
+        }
+
+
+        .sidebar ul li {
+
+            margin: 6px 12px;
+
+        }
+
+
+        .sidebar ul li a {
+
+            display: block;
+
+            text-decoration: none;
+
+            color: #dbeafe;
+
+            padding: 15px 18px;
+
+            border-radius: 8px;
+
+            transition: .3s;
+
+            font-size: 15px;
+
+        }
+
+
+        .sidebar ul li a:hover {
+
+            background: #3b82f6;
+
+            color: #fff;
+
+        }
+
+
+        /* =====================================================
+           MAIN
+        ===================================================== */
+
+        .main {
+
+            margin-left: 250px;
+
+            padding: 30px;
+
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        .header {
+
+            background: #ffffff;
+
+            border-radius: 12px;
+
+            padding: 20px 30px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            box-shadow:
+                0 10px 25px
+                rgba(0, 0, .08);
+
+        }
+
+
+        .header h1 {
+
+            color: #1e293b;
+
+            font-size: 28px;
+
+        }
+
+
+        .logout {
+
+            text-decoration: none;
+
+            background: #ef4444;
+
+            color: white;
+
+            padding: 10px 20px;
+
+            border-radius: 8px;
+
+            font-weight: bold;
+
+        }
+
+
+        .logout:hover {
+
+            background: #dc2626;
+
+        }
+
+
+        /* =====================================================
+           CARDS
+        ===================================================== */
+
+        .cards {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(220px, 1fr)
+                );
+
+            gap: 25px;
+
+            margin-top: 30px;
+
+        }
+
+
+        .card {
+
+            border-radius: 15px;
+
+            color: #fff;
+
+            padding: 28px;
+
+            box-shadow:
+                0 10px 25px
+                rgba(0, 0, .15);
+
+        }
+
+
+        .card:nth-child(1) {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #2563eb,
+                    #60a5fa
+                );
+
+        }
+
+
+        .card:nth-child(2) {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #059669,
+                    #34d399
+                );
+
+        }
+
+
+        .card:nth-child(3) {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #d97706,
+                    #fbbf24
+                );
+
+        }
+
+
+        .card:nth-child(4) {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #7c3aed,
+                    #a78bfa
+                );
+
+        }
+
+
+        .card h2 {
+
+            font-size: 42px;
+
+        }
+
+
+        .card p {
+
+            margin-top: 12px;
+
+            font-size: 18px;
+
+        }
+
+
+        /* =====================================================
+           SECTION
+        ===================================================== */
+
+        .section {
+
+            margin-top: 40px;
+
+        }
+
+
+        .section h2 {
+
+            margin-bottom: 20px;
+
+            color: #1e293b;
+
+        }
+
+
+        /* =====================================================
+           TABLE
+        ===================================================== */
+
+        table {
+
+            width: 100%;
+
+            border-collapse: collapse;
+
+            background: #fff;
+
+            border-radius: 10px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 10px 25px
+                rgba(0, 0, .08);
+
+        }
+
+
+        table th {
+
+            background: #334155;
+
+            color: #fff;
+
+            padding: 15px;
+
+            white-space: nowrap;
+
+        }
+
+
+        table td {
+
+            padding: 15px;
+
+            text-align: center;
+
+            border-bottom:
+                1px solid
+                #e5e7eb;
+
+        }
+
+
+        table tr:hover {
+
+            background: #f8fafc;
+
+        }
+
+
+        /* =====================================================
+           BUTTONS
+        ===================================================== */
+
+        .btn {
+
+            text-decoration: none;
+
+            color: #fff;
+
+            padding: 8px 15px;
+
+            border-radius: 6px;
+
+            font-size: 14px;
+
+            margin: 2px;
+
+            display: inline-block;
+
+        }
+
+
+        .view {
+
+            background: #2563eb;
+
+        }
+
+
+        .delete {
+
+            background: #ef4444;
+
+        }
+
+
+        .add {
+
+            background: #16a34a;
+
+        }
+
+
+        .manage {
+
+            background: #7c3aed;
+
+        }
+
+
+        .bill {
+
+            background: #ea580c;
+
+        }
+
+
+        .btn:hover {
+
+            opacity: .9;
+
+        }
+
+
+        /* =====================================================
+           NO PATIENTS
+        ===================================================== */
+
+        .no-data {
+
+            text-align: center;
+
+            padding: 20px;
+
+            color: #64748b;
+
+            font-weight: bold;
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media screen and (max-width: 900px) {
+
+            .sidebar {
+
+                width: 200px;
+
+            }
+
+
+            .main {
+
+                margin-left: 200px;
+
+                padding: 20px;
+
+            }
+
+
+            .header h1 {
+
+                font-size: 22px;
+
+            }
+
+        }
